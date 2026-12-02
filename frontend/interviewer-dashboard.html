@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard — Docket</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%231F6F5C'%3E%3Crect x='3' y='4' width='18' height='17' rx='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-shell">
+  <aside class="sidebar">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+      </span>
+      Docket
+    </a>
+    <nav class="side-nav">
+      <a href="interviewer-dashboard.html" class="is-active">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+        Dashboard
+      </a>
+      <a href="interviewer-dashboard.html#availability">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15.5 14"/></svg>
+        My availability
+      </a>
+      <a href="profile.html?role=interviewer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        Profile
+      </a>
+    </nav>
+    <div class="sidebar-foot">
+      <div class="sidebar-user">
+        <div class="avatar avatar-sm" data-current-user="initials">AR</div>
+        <div>
+          <span class="name" data-current-user="name">Arvind Rao</span>
+          <span class="role" data-current-user="role-label">Interviewer account</span>
+        </div>
+      </div>
+      <a href="index.html" class="logout-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+        Log out
+      </a>
+    </div>
+  </aside>
+
+  <div class="main-col">
+    <header class="topbar">
+      <div style="display:flex;align-items:center;gap:14px;">
+        <button class="sidebar-toggle" aria-label="Open sidebar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+        <h1 data-current-user="welcome">Welcome back</h1>
+      </div>
+      <div class="topbar-right">
+        
+        <a href="profile.html?role=interviewer" class="avatar avatar-sm" data-current-user="initials">AR</a>
+      </div>
+    </header>
+
+    <div class="page-body">
+      <div class="stat-grid">
+        <div class="stat-tile">
+          <div class="label">Upcoming interviews</div>
+          <div class="value" id="statUpcomingCount">—</div>
+          <div class="delta">Pending + confirmed</div>
+        </div>
+        <div class="stat-tile">
+          <div class="label">Completed total</div>
+          <div class="value">47</div>
+          <div class="delta">Sample figure</div>
+        </div>
+        <div class="stat-tile">
+          <div class="label">Avg. rating given</div>
+          <div class="value">3.8<span style="font-size:1rem;color:var(--text-muted);">/5</span></div>
+          <div class="delta">Sample figure</div>
+        </div>
+        <div class="stat-tile">
+          <div class="label">Feedback pending</div>
+          <div class="value">1</div>
+          <div class="delta">Sample figure</div>
+        </div>
+      </div>
+
+      <div class="panel" style="margin-bottom:24px;">
+        <div class="panel-head">
+          <h2>Your upcoming interviews</h2>
+        </div>
+        <div class="panel-body no-pad">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Candidate</th>
+                <th>Company</th>
+                <th>Date &amp; time</th>
+                <th>Status</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody data-render-interviews="interviewer"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="panel" id="availability">
+        <div class="panel-head">
+          <h2>Your availability this week</h2>
+          <span style="font-size:0.85rem;color:var(--text-muted);">Tap a slot to toggle it</span>
+        </div>
+        <div class="panel-body" style="padding-bottom:22px;">
+          <div class="avail-grid">
+            <div class="row-label"></div>
+            <div class="col-label">Mon</div>
+            <div class="col-label">Tue</div>
+            <div class="col-label">Wed</div>
+            <div class="col-label">Thu</div>
+            <div class="col-label">Fri</div>
+            <div class="col-label">Sat</div>
+            <div class="col-label">Sun</div>
+
+            <div class="row-label">9:00 AM</div>
+            <div class="avail-cell is-booked" title="Rohit Verma — booked"></div>
+            <div class="avail-cell"></div>
+            <div class="avail-cell is-available"></div>
+            <div class="avail-cell is-available"></div>
+            <div class="avail-cell"></div>
+            <div class="avail-cell"></div>
+            <div class="avail-cell"></div>
+
+            <div class="row-label">11:00 AM</div>
+            <div class="avail-cell"></div>
+            <div class="avail-cell is-available"></div>
+            <div class="avail-cell"></div>
+            <div class="avail-cell"></div>
+            <div class="avail-cell is-available"></div>
+            <div class="avail-cell"></div>
+            <div class="avail-cell"></div>
+
+            <div class="row-label">1:00 PM</div>
+            <div class="avail-cell"></div>
+            <div class="avail-cell"></div>
+            <div class="avail-cell is-booked" title="Interview panel sync"></div>
+            <div class="avail-cell"></div>
+            <div class="avail-cell"></div>
+            <div class="avail-cell"></div>
+            <div class="avail-cell"></div>
+
+            <div class="row-label">3:00 PM</div>
+            <div class="avail-cell is-available"></div>
+            <div class="avail-cell"></div>
+            <div class="avail-cell"></div>
+            <div class="avail-cell"></div>
+            <div class="avail-cell is-available"></div>
+            <div class="avail-cell"></div>
+            <div class="avail-cell"></div>
+
+            <div class="row-label">5:00 PM</div>
+            <div class="avail-cell"></div>
+            <div class="avail-cell"></div>
+            <div class="avail-cell"></div>
+            <div class="avail-cell"></div>
+            <div class="avail-cell"></div>
+            <div class="avail-cell"></div>
+            <div class="avail-cell"></div>
+          </div>
+          <div style="display:flex;gap:18px;margin-top:18px;font-size:0.8rem;color:var(--text-muted);">
+            <span style="display:flex;align-items:center;gap:6px;"><span style="width:10px;height:10px;border-radius:3px;background:#dcfce7;border:1px solid #22c55e;display:inline-block;"></span> Available</span>
+            <span style="display:flex;align-items:center;gap:6px;"><span style="width:10px;height:10px;border-radius:3px;background:#fee2e2;border:1px solid #ef4444;display:inline-block;"></span> Booked</span>
+            <span style="display:flex;align-items:center;gap:6px;"><span style="width:10px;height:10px;border-radius:3px;border:1px solid var(--line);display:inline-block;"></span> Not set</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+  <span></span>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

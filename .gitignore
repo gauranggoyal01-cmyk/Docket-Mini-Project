@@ -1,0 +1,27 @@
+# --- Python ------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+*.log
+
+# --- Your real secrets (setup.py generates this -- never commit it) ----------
+.env
+backend/.env
+
+# --- Visual Studio -------------------------------------------------------------
+.vs/
+*.user
+*.suo
+
+# --- VS Code (keep the shared config, ignore personal machine state) ----------
+.vscode/*
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# --- OS ------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+
+# --- Logs ------------------------------------------------------------------------
+backend/logs/

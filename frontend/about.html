@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About — Docket</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%231F6F5C'%3E%3Crect x='3' y='4' width='18' height='17' rx='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="brand">
+      <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></span>
+      Docket
+    </a>
+    <nav class="nav-links">
+      <a href="index.html#features">Features</a>
+      <a href="index.html#how-it-works">How it works</a>
+      <a href="about.html">About</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="login.html" class="btn btn-ghost">Log in</a>
+      <a href="register.html" class="btn btn-primary">Create account</a>
+      <button class="nav-toggle" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<section class="section">
+  <div class="container">
+    <div class="two-col">
+      <div>
+        <h1 style="font-size:clamp(2rem,3.6vw,2.7rem);max-width:14ch;">Why we built Docket</h1>
+        <p class="lede" style="margin-top:18px;">Placement season means dozens of interviews across a handful of interviewers, coordinated over email and spreadsheets. Docket started as a simpler way to do that: one calendar both sides can see, so booking a slot doesn't take three replies to confirm.</p>
+        <p class="lede" style="margin-top:14px;">It's built as a front-end prototype first — every screen a company or an interviewer would need, wired to sample data instead of a live server, so the workflow can be judged before a single line of backend code exists.</p>
+        <div class="stat-line">
+          <div><strong>2</strong><span>Roles — company &amp; interviewer</span></div>
+          <div><strong>9</strong><span>Connected pages in the workflow</span></div>
+          <div><strong>100%</strong><span>Client-side demo, no data leaves your browser</span></div>
+        </div>
+      </div>
+      <div>
+        <div class="panel">
+          <div class="panel-head"><h2>What stays constant</h2></div>
+          <div class="panel-body" style="padding-top:6px;padding-bottom:6px;">
+            <div style="padding:16px 0;border-bottom:1px solid var(--line);">
+              <strong style="font-size:0.95rem;">Two dashboards, one source of truth</strong>
+              <p style="color:var(--text-muted);font-size:0.88rem;margin-top:4px;">A company and an interviewer never edit each other's view directly — both just read from the same schedule.</p>
+            </div>
+            <div style="padding:16px 0;border-bottom:1px solid var(--line);">
+              <strong style="font-size:0.95rem;">No slot gets double-booked</strong>
+              <p style="color:var(--text-muted);font-size:0.88rem;margin-top:4px;">Companies can only pick times an interviewer has already marked open.</p>
+            </div>
+            <div style="padding:16px 0;">
+              <strong style="font-size:0.95rem;">Feedback lives with the interview</strong>
+              <p style="color:var(--text-muted);font-size:0.88rem;margin-top:4px;">Not in a separate spreadsheet someone has to go find later.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-head">
+      <h2>Questions people ask</h2>
+    </div>
+    <div style="max-width:70ch;">
+      <div class="faq-item">
+        <button class="faq-question">Is this connected to a real backend?
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-answer"><p>Not yet — this is a front-end prototype. All the data you see (interviews, interviewers, candidates) comes from one file in the code, structured so a real backend can be dropped in without touching the rest of the app.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Can a company and an interviewer share a login?
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-answer"><p>No — each role gets its own account type and its own dashboard, so a recruiter never sees an interviewer's private settings, and vice versa.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">What happens after an interview is scheduled?
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-answer"><p>Both sides see it on their dashboard and get a reminder before it starts. Afterward, the interviewer leaves feedback directly against that interview.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Can I customize this for my own project?
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-answer"><p>Yes — the colors, fonts, and layout rules live in one shared stylesheet, so re-theming or extending the site doesn't mean editing every page by hand.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Does it work on a phone?
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-answer"><p>Yes — every page, including the sidebar and dashboards, adapts down to a phone-sized screen.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <div class="container">
+    <div class="two-col">
+      <div>
+        <h2>Get in touch</h2>
+        <p class="lede" style="margin-top:14px;">Questions about the project or want to suggest a feature — send a note.</p>
+      </div>
+      <form id="contactForm" novalidate>
+        <div class="form-group">
+          <label class="form-label" for="cName">Name</label>
+          <input class="form-control" id="cName" name="name" required placeholder="Your name">
+          <span class="form-error">Enter your name.</span>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="cEmail">Email</label>
+          <input class="form-control" type="email" id="cEmail" name="email" required placeholder="you@example.com">
+          <span class="form-error">Enter a valid email address.</span>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="cMessage">Message</label>
+          <textarea class="form-control" id="cMessage" name="message" required placeholder="How can we help?"></textarea>
+          <span class="form-error">Enter a message.</span>
+        </div>
+        <button type="submit" class="btn btn-primary">Send message</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a href="index.html" class="brand">
+          <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></span>
+          Docket
+        </a>
+        <p>The shared calendar for companies and interviewers.</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <ul><li><a href="index.html#features">Features</a></li><li><a href="index.html#how-it-works">How it works</a></li><li><a href="register.html">Create account</a></li></ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul><li><a href="about.html">About</a></li><li><a href="about.html#contact">Contact</a></li></ul>
+      </div>
+      <div>
+        <h4>Account</h4>
+        <ul><li><a href="login.html">Log in</a></li><li><a href="register.html">Register</a></li></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Docket. Built as a college project.</span>
+      <span>Made for interviewers and hiring teams</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+  <span></span>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

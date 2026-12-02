@@ -1,0 +1,16 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run Docket",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/backend/run.py",
+      "cwd": "${workspaceFolder}/backend",
+      "console": "integratedTerminal",
+      "windows": { "python": "${workspaceFolder}/backend/.venv/Scripts/python.exe" },
+      "osx": { "python": "${workspaceFolder}/backend/.venv/bin/python" },
+      "linux": { "python": "${workspaceFolder}/backend/.venv/bin/python" }
+    }
+  ]
+}

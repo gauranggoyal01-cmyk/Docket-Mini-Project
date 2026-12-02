@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Interview details — Docket</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%231F6F5C'%3E%3Crect x='3' y='4' width='18' height='17' rx='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-shell">
+
+  <!-- Company sidebar: shown by default, hidden if ?role=interviewer -->
+  <aside class="sidebar" data-role-show="company">
+    <a href="index.html" class="brand">
+      <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></span>
+      Docket
+    </a>
+    <nav class="side-nav">
+      <a href="company-dashboard.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>Dashboard</a>
+      <a href="schedule-interview.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>Schedule interview</a>
+      <a href="profile.html?role=company"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>Profile</a>
+    </nav>
+    <div class="sidebar-foot">
+      <div class="sidebar-user"><div class="avatar avatar-sm" data-current-user="initials">TN</div><div><span class="name" data-current-user="name">TechNova Solutions</span><span class="role" data-current-user="role-label">Company account</span></div></div>
+      <a href="index.html" class="logout-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>Log out</a>
+    </div>
+  </aside>
+
+  <!-- Interviewer sidebar: hidden by default, shown if ?role=interviewer -->
+  <aside class="sidebar" data-role-show="interviewer" style="display:none;">
+    <a href="index.html" class="brand">
+      <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></span>
+      Docket
+    </a>
+    <nav class="side-nav">
+      <a href="interviewer-dashboard.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>Dashboard</a>
+      <a href="interviewer-dashboard.html#availability"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15.5 14"/></svg>My availability</a>
+      <a href="profile.html?role=interviewer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>Profile</a>
+    </nav>
+    <div class="sidebar-foot">
+      <div class="sidebar-user"><div class="avatar avatar-sm" data-current-user="initials">AR</div><div><span class="name" data-current-user="name">Arvind Rao</span><span class="role" data-current-user="role-label">Interviewer account</span></div></div>
+      <a href="index.html" class="logout-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>Log out</a>
+    </div>
+  </aside>
+
+  <div class="main-col">
+    <header class="topbar">
+      <div style="display:flex;align-items:center;gap:14px;">
+        <button class="sidebar-toggle" aria-label="Open sidebar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+        <a href="company-dashboard.html" data-role-href="company-dashboard.html|interviewer-dashboard.html" class="btn btn-ghost btn-sm">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+          Back to dashboard
+        </a>
+      </div>
+    </header>
+
+    <div class="page-body">
+      <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:24px;">
+        <div style="display:flex;align-items:center;gap:16px;">
+          <div class="avatar avatar-lg" id="detailAvatar">--</div>
+          <div>
+            <h1 style="font-size:1.5rem;" id="detailName">Loading…</h1>
+            <p style="color:var(--text-muted);margin-top:4px;" id="detailSubtitle">&nbsp;</p>
+          </div>
+        </div>
+        <span class="badge badge-pending" style="font-size:0.85rem;padding:7px 14px;" id="detailStatusBadge">—</span>
+      </div>
+
+      <div style="display:grid;grid-template-columns:1.4fr 1fr;gap:24px;align-items:start;">
+        <div>
+          <div class="panel" style="margin-bottom:24px;">
+            <div class="panel-head"><h2>Interview details</h2></div>
+            <div class="panel-body" style="padding-top:6px;padding-bottom:18px;">
+              <div style="display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line);font-size:0.92rem;"><span style="color:var(--text-muted);">Date &amp; time</span><strong id="detailDateTime">—</strong></div>
+              <div style="display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line);font-size:0.92rem;"><span style="color:var(--text-muted);">Duration</span><strong id="detailDuration">—</strong></div>
+              <div style="display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line);font-size:0.92rem;" data-role-show="company"><span style="color:var(--text-muted);">Interviewer</span><strong id="detailInterviewerName">—</strong></div>
+              <div style="display:none;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line);font-size:0.92rem;" data-role-show="interviewer"><span style="color:var(--text-muted);">Company</span><strong id="detailCompanyName">—</strong></div>
+              <div style="display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line);font-size:0.92rem;"><span style="color:var(--text-muted);">Interview type</span><strong id="detailType">—</strong></div>
+              <div style="display:flex;justify-content:space-between;padding:12px 0;font-size:0.92rem;"><span style="color:var(--text-muted);">Mode</span><strong id="detailMode">—</strong></div>
+            </div>
+          </div>
+
+          <div class="panel" style="margin-bottom:24px;">
+            <div class="panel-head"><h2>Candidate</h2></div>
+            <div class="panel-body" style="padding-top:6px;padding-bottom:18px;">
+              <div style="display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line);font-size:0.92rem;"><span style="color:var(--text-muted);">Email</span><strong id="detailCandidateEmail">—</strong></div>
+              <div style="display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line);font-size:0.92rem;"><span style="color:var(--text-muted);">Experience</span><strong id="detailCandidateExperience">—</strong></div>
+              <div style="display:flex;justify-content:space-between;padding:12px 0;font-size:0.92rem;"><span style="color:var(--text-muted);">Notes</span><strong id="detailNotes">—</strong></div>
+            </div>
+          </div>
+
+          <!-- Interviewer-only: feedback form -->
+          <div class="panel" data-role-show="interviewer" style="display:none;">
+            <div class="panel-head"><h2>Leave feedback</h2></div>
+            <div class="panel-body" style="padding-top:18px;padding-bottom:22px;">
+              <form id="feedbackForm" novalidate>
+                <div class="form-group">
+                  <label class="form-label">Overall rating</label>
+                  <div class="star-rating" data-rating="0">
+                    <button type="button" class="star-btn" data-value="1">★</button>
+                    <button type="button" class="star-btn" data-value="2">★</button>
+                    <button type="button" class="star-btn" data-value="3">★</button>
+                    <button type="button" class="star-btn" data-value="4">★</button>
+                    <button type="button" class="star-btn" data-value="5">★</button>
+                  </div>
+                  <input type="hidden" name="rating">
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="strengths">Strengths</label>
+                  <textarea class="form-control" id="strengths" name="strengths" placeholder="What stood out?"></textarea>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="improvement">Areas to improve</label>
+                  <textarea class="form-control" id="improvement" name="improvement" placeholder="What would you flag?"></textarea>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="recommendation">Recommendation</label>
+                  <select class="form-control" id="recommendation" name="recommendation">
+                    <option>Strong hire</option>
+                    <option>Hire</option>
+                    <option>No hire</option>
+                    <option>Strong no hire</option>
+                  </select>
+                </div>
+                <button type="submit" class="btn btn-primary">Submit feedback</button>
+              </form>
+            </div>
+          </div>
+
+          <!-- Company-only: reschedule/cancel -->
+          <div class="panel" data-role-show="company">
+            <div class="panel-head"><h2>Manage interview</h2></div>
+            <div class="panel-body" style="padding-top:18px;padding-bottom:22px;display:flex;gap:12px;">
+              <a href="schedule-interview.html" class="btn btn-outline">Reschedule</a>
+              <button type="button" class="btn btn-danger-outline" id="cancelInterviewBtn">Cancel interview</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head"><h2>Activity</h2></div>
+          <div class="panel-body" style="padding-top:22px;padding-bottom:22px;">
+            <div class="activity-list">
+              <div class="activity-item">
+                <h4>Interview scheduled</h4>
+                <span>12 Sep, 4:02 PM</span>
+              </div>
+              <div class="activity-item">
+                <h4>Confirmation sent to candidate</h4>
+                <span>12 Sep, 4:03 PM</span>
+              </div>
+              <div class="activity-item">
+                <h4>Reminder sent</h4>
+                <span>17 Sep, 10:00 AM</span>
+              </div>
+              <div class="activity-item is-pending" id="activityFeedbackItem">
+                <h4 id="activityFeedbackTitle">Feedback submitted</h4>
+                <span id="activityFeedbackTime">Pending — after the interview</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+  <span></span>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

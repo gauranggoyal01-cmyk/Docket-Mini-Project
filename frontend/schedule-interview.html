@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Schedule an interview — Docket</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%231F6F5C'%3E%3Crect x='3' y='4' width='18' height='17' rx='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-shell">
+  <aside class="sidebar">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+      </span>
+      Docket
+    </a>
+    <nav class="side-nav">
+      <a href="company-dashboard.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+        Dashboard
+      </a>
+      <a href="schedule-interview.html" class="is-active">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        Schedule interview
+      </a>
+      
+      <a href="profile.html?role=company">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        Profile
+      </a>
+    </nav>
+    <div class="sidebar-foot">
+      <div class="sidebar-user">
+        <div class="avatar avatar-sm" data-current-user="initials">TN</div>
+        <div>
+          <span class="name" data-current-user="name">TechNova Solutions</span>
+          <span class="role" data-current-user="role-label">Company account</span>
+        </div>
+      </div>
+      <a href="index.html" class="logout-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+        Log out
+      </a>
+    </div>
+  </aside>
+
+  <div class="main-col">
+    <header class="topbar">
+      <div style="display:flex;align-items:center;gap:14px;">
+        <button class="sidebar-toggle" aria-label="Open sidebar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+        <h1>Schedule an interview</h1>
+      </div>
+      <a href="company-dashboard.html" class="btn btn-ghost btn-sm">Cancel</a>
+    </header>
+
+    <div class="page-body">
+      <div style="display:grid;grid-template-columns:1.6fr 1fr;gap:24px;align-items:start;">
+
+        <form id="scheduleForm" novalidate class="panel">
+          <div class="panel-head"><h2>Interview details</h2></div>
+          <div class="panel-body" style="padding-top:18px;padding-bottom:22px;">
+            <div class="form-banner-error"></div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="candidate">Candidate</label>
+                <input class="form-control" list="candidateList" id="candidate" name="candidate" required placeholder="Start typing a name">
+                <datalist id="candidateList">
+                  <option>Priya Sharma</option>
+                  <option>Rohit Verma</option>
+                  <option>Ananya Iyer</option>
+                  <option>Karan Mehta</option>
+                  <option>Sneha Reddy</option>
+                  <option>Arjun Nair</option>
+                </datalist>
+                <span class="form-error">Enter or pick a candidate.</span>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="position">Position</label>
+                <input class="form-control" id="position" name="position" required placeholder="e.g. Backend Developer">
+                <span class="form-error">Enter the position.</span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="interviewer">Interviewer</label>
+              <select class="form-control" id="interviewer" name="interviewer" required>
+                <option value="">Loading interviewers…</option>
+              </select>
+              <span class="form-error">Choose an interviewer.</span>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="type">Interview type</label>
+                <select class="form-control" id="type" name="type">
+                  <option>Technical</option>
+                  <option>System Design</option>
+                  <option>HR Round</option>
+                  <option>Managerial</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="duration">Duration</label>
+                <select class="form-control" id="duration" name="duration">
+                  <option>30 min</option>
+                  <option selected>45 min</option>
+                  <option>60 min</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="date">Date</label>
+                <input class="form-control" type="date" id="date" name="date" required>
+                <span class="form-error">Pick a date.</span>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="time">Time</label>
+                <input class="form-control" type="time" id="time" name="time" required>
+                <span class="form-error">Pick a time.</span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="mode">Mode</label>
+              <select class="form-control" id="mode" name="mode">
+                <option>Online — link generated automatically</option>
+                <option>In-person</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="notes">Notes for the interviewer</label>
+              <textarea class="form-control" id="notes" name="notes" placeholder="Anything the interviewer should know beforehand"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Schedule &amp; send invites</button>
+          </div>
+        </form>
+
+        <div class="panel">
+          <div class="panel-head"><h2>Summary</h2></div>
+          <div class="panel-body" style="padding-top:6px;padding-bottom:18px;" id="scheduleSummary">
+            <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line);font-size:0.88rem;"><span style="color:var(--text-muted);">Candidate</span><strong>—</strong></div>
+            <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line);font-size:0.88rem;"><span style="color:var(--text-muted);">Position</span><strong>—</strong></div>
+            <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line);font-size:0.88rem;"><span style="color:var(--text-muted);">Interviewer</span><strong>—</strong></div>
+            <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line);font-size:0.88rem;"><span style="color:var(--text-muted);">Type</span><strong>—</strong></div>
+            <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line);font-size:0.88rem;"><span style="color:var(--text-muted);">Date</span><strong>—</strong></div>
+            <div style="display:flex;justify-content:space-between;padding:10px 0;font-size:0.88rem;"><span style="color:var(--text-muted);">Time</span><strong>—</strong></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

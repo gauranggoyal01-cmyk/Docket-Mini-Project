@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile settings — Docket</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%231F6F5C'%3E%3Crect x='3' y='4' width='18' height='17' rx='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-shell">
+
+  <aside class="sidebar" data-role-show="company">
+    <a href="index.html" class="brand">
+      <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></span>
+      Docket
+    </a>
+    <nav class="side-nav">
+      <a href="company-dashboard.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>Dashboard</a>
+      <a href="schedule-interview.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>Schedule interview</a>
+      <a href="profile.html?role=company" class="is-active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>Profile</a>
+    </nav>
+    <div class="sidebar-foot">
+      <div class="sidebar-user"><div class="avatar avatar-sm" data-current-user="initials">TN</div><div><span class="name" data-current-user="name">TechNova Solutions</span><span class="role" data-current-user="role-label">Company account</span></div></div>
+      <a href="index.html" class="logout-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>Log out</a>
+    </div>
+  </aside>
+
+  <aside class="sidebar" data-role-show="interviewer" style="display:none;">
+    <a href="index.html" class="brand">
+      <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></span>
+      Docket
+    </a>
+    <nav class="side-nav">
+      <a href="interviewer-dashboard.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>Dashboard</a>
+      <a href="interviewer-dashboard.html#availability"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15.5 14"/></svg>My availability</a>
+      <a href="profile.html?role=interviewer" class="is-active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>Profile</a>
+    </nav>
+    <div class="sidebar-foot">
+      <div class="sidebar-user"><div class="avatar avatar-sm" data-current-user="initials">AR</div><div><span class="name" data-current-user="name">Arvind Rao</span><span class="role" data-current-user="role-label">Interviewer account</span></div></div>
+      <a href="index.html" class="logout-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>Log out</a>
+    </div>
+  </aside>
+
+  <div class="main-col">
+    <header class="topbar">
+      <div style="display:flex;align-items:center;gap:14px;">
+        <button class="sidebar-toggle" aria-label="Open sidebar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+        <h1>Profile settings</h1>
+      </div>
+      <a href="company-dashboard.html" data-role-href="company-dashboard.html|interviewer-dashboard.html" class="btn btn-ghost btn-sm">Back to dashboard</a>
+    </header>
+
+    <div class="page-body">
+      <div class="tab-bar">
+        <button class="tab-btn is-active" data-tab="info">Profile info</button>
+        <button class="tab-btn" data-tab="security">Security</button>
+        <button class="tab-btn" data-tab="notifications">Notifications</button>
+      </div>
+
+      <div class="tab-panel is-active" data-tab="info">
+        <div class="panel">
+          <div class="panel-body" style="padding-top:26px;padding-bottom:26px;max-width:560px;">
+            <div class="form-banner-error"></div>
+            <div style="display:flex;align-items:center;gap:20px;margin-bottom:28px;">
+              <div class="avatar avatar-lg" id="avatarPreview" data-current-user="initials">&nbsp;</div>
+              <div>
+                <button type="button" class="btn btn-outline btn-sm" id="avatarTrigger">Change photo</button>
+                <input type="file" id="avatarInput" accept="image/*" hidden>
+                <p class="form-hint">Preview only for now — profile photos aren't saved yet.</p>
+              </div>
+            </div>
+
+            <div class="form-group" data-role-show="company">
+              <label class="form-label" for="pName">Company name</label>
+              <input class="form-control" id="pName" maxlength="150">
+            </div>
+            <div class="form-group" data-role-show="interviewer" style="display:none;">
+              <label class="form-label" for="pNameI">Full name</label>
+              <input class="form-control" id="pNameI" maxlength="150">
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="pEmail">Email</label>
+              <input class="form-control" type="email" id="pEmail" readonly>
+              <p class="form-hint">This is your login email and can't be changed here.</p>
+            </div>
+
+            <div class="form-row" data-role-show="company">
+              <div class="form-group">
+                <label class="form-label" for="pContact">HR contact name</label>
+                <input class="form-control" id="pContact" maxlength="150">
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="pIndustry">Industry</label>
+                <select class="form-control" id="pIndustry"><option>Software / IT</option><option>Finance</option><option>Education</option><option>Other</option></select>
+              </div>
+            </div>
+
+            <div class="form-group" data-role-show="company">
+              <label class="form-label" for="pCompanySize">Company size</label>
+              <select class="form-control" id="pCompanySize"><option>1–10</option><option>11–50</option><option>51–200</option><option>200+</option></select>
+            </div>
+
+            <div class="form-row" data-role-show="interviewer" style="display:none;">
+              <div class="form-group">
+                <label class="form-label" for="pExpertise">Area of expertise</label>
+                <select class="form-control" id="pExpertise"><option>Frontend Development</option><option>Backend Development</option><option>Data Science</option><option>System Design</option><option>HR &amp; Behavioral</option></select>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="pExperience">Years of experience</label>
+                <input class="form-control" type="number" id="pExperience" min="0" max="60">
+              </div>
+            </div>
+
+            <button type="button" class="btn btn-primary" id="saveProfileBtn">Save changes</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-panel" data-tab="security">
+        <div class="panel">
+          <div class="panel-body" style="padding-top:26px;padding-bottom:26px;max-width:420px;">
+            <div class="form-banner-error"></div>
+            <div class="form-group">
+              <label class="form-label" for="curPass">Current password</label>
+              <input class="form-control" type="password" id="curPass" autocomplete="current-password">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="newPass">New password</label>
+              <input class="form-control" type="password" id="newPass" autocomplete="new-password">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="confPass">Confirm new password</label>
+              <input class="form-control" type="password" id="confPass" autocomplete="new-password">
+            </div>
+            <button type="button" class="btn btn-primary" id="updatePasswordBtn">Update password</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-panel" data-tab="notifications">
+        <div class="panel">
+          <div class="panel-body" style="padding-top:6px;padding-bottom:6px;max-width:520px;">
+            <div class="switch-row">
+              <div class="switch-label"><strong>Email notifications</strong><span>New bookings, cancellations, and reminders</span></div>
+              <label class="switch"><input type="checkbox" checked><span class="track"></span></label>
+            </div>
+            <div class="switch-row">
+              <div class="switch-label"><strong>SMS reminders</strong><span>A text 30 minutes before each interview</span></div>
+              <label class="switch"><input type="checkbox" checked><span class="track"></span></label>
+            </div>
+            <div class="switch-row">
+              <div class="switch-label"><strong>Weekly summary</strong><span>A Monday digest of the week's interviews</span></div>
+              <label class="switch"><input type="checkbox"><span class="track"></span></label>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+  <span></span>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

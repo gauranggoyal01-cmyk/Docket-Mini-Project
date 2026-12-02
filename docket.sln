@@ -1,0 +1,37 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "DocketServer", "backend\DocketServer.pyproj", "{168FE50F-B00C-4543-962A-2B954F6EC901}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "frontend", "frontend", "{AFFEC338-FE20-4129-B270-4AB2F66000AB}"
+	ProjectSection(SolutionItems) = preProject
+		frontend\about.html = frontend\about.html
+		frontend\company-dashboard.html = frontend\company-dashboard.html
+		frontend\index.html = frontend\index.html
+		frontend\interview-details.html = frontend\interview-details.html
+		frontend\interviewer-dashboard.html = frontend\interviewer-dashboard.html
+		frontend\login.html = frontend\login.html
+		frontend\profile.html = frontend\profile.html
+		frontend\register.html = frontend\register.html
+		frontend\schedule-interview.html = frontend\schedule-interview.html
+		frontend\script.js = frontend\script.js
+		frontend\style.css = frontend\style.css
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{168FE50F-B00C-4543-962A-2B954F6EC901}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{168FE50F-B00C-4543-962A-2B954F6EC901}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{168FE50F-B00C-4543-962A-2B954F6EC901}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{168FE50F-B00C-4543-962A-2B954F6EC901}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

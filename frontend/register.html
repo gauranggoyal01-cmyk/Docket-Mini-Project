@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Create your account — Docket</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%231F6F5C'%3E%3Crect x='3' y='4' width='18' height='17' rx='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="auth-shell">
+  <div class="auth-brand-side">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+      </span>
+      Docket
+    </a>
+    <div class="auth-brand-copy">
+      <h2>Set up once. Stop rescheduling forever.</h2>
+      <p>Whether you're hiring or interviewing, your account takes about a minute to set up.</p>
+    </div>
+    <span class="footnote">© 2026 Docket</span>
+  </div>
+
+  <div class="auth-form-side">
+    <div class="auth-form-wrap">
+      <a href="index.html" class="back-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+        Back to home
+      </a>
+      <h1>Create your account</h1>
+      <p class="lede">Tell us which side of the interview you're on.</p>
+
+      <div class="role-tabs">
+        <button type="button" class="role-tab is-active" data-role="company">Company</button>
+        <button type="button" class="role-tab" data-role="interviewer">Interviewer</button>
+      </div>
+
+      <form id="registerForm" novalidate data-active-role="company">
+        <div class="form-banner-error"></div>
+
+        <div class="role-fields is-active" data-role-fields="company">
+          <div class="form-group">
+            <label class="form-label" for="companyName">Company name</label>
+            <input class="form-control" type="text" id="companyName" name="companyName" required placeholder="TechNova Solutions">
+            <span class="form-error">Enter your company name.</span>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="contactName">HR contact name</label>
+            <input class="form-control" type="text" id="contactName" name="contactName" required placeholder="Aditi Sharma">
+            <span class="form-error">Enter a contact name.</span>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="companySize">Company size</label>
+              <select class="form-control" id="companySize" name="companySize">
+                <option>1–10</option>
+                <option>11–50</option>
+                <option>51–200</option>
+                <option>200+</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="industry">Industry</label>
+              <select class="form-control" id="industry" name="industry">
+                <option>Software / IT</option>
+                <option>Finance</option>
+                <option>Education</option>
+                <option>Other</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="role-fields" data-role-fields="interviewer">
+          <div class="form-group">
+            <label class="form-label" for="fullName">Full name</label>
+            <input class="form-control" type="text" id="fullName" name="fullName" required placeholder="Arvind Rao">
+            <span class="form-error">Enter your full name.</span>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="expertise">Area of expertise</label>
+              <select class="form-control" id="expertise" name="expertise">
+                <option>Frontend Development</option>
+                <option>Backend Development</option>
+                <option>Data Science</option>
+                <option>System Design</option>
+                <option>HR &amp; Behavioral</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="experience">Years of experience</label>
+              <input class="form-control" type="number" id="experience" name="experience" min="0" placeholder="5">
+            </div>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="regEmail">Work email</label>
+          <input class="form-control" type="email" id="regEmail" name="email" required placeholder="you@company.com">
+          <span class="form-error">Enter a valid email address.</span>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="regPassword">Password</label>
+            <input class="form-control" type="password" id="regPassword" name="password" required placeholder="Create a password" data-role="password">
+            <span class="form-error">Enter a password.</span>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="regPasswordConfirm">Confirm password</label>
+            <input class="form-control" type="password" id="regPasswordConfirm" name="passwordConfirm" required placeholder="Re-enter password" data-role="password-confirm">
+            <span class="form-error">Passwords don't match.</span>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="checkbox-row">
+            <input type="checkbox" required>
+            I agree to the Terms of Service and Privacy Policy
+          </label>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block" data-role-submit-label="register">Create company account</button>
+      </form>
+
+      <p class="auth-switch">Already have an account? <a href="login.html">Log in</a></p>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

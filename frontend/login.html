@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Log in — Docket</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%231F6F5C'%3E%3Crect x='3' y='4' width='18' height='17' rx='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="auth-shell">
+  <div class="auth-brand-side">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+      </span>
+      Docket
+    </a>
+    <div class="auth-brand-copy">
+      <h2>Your interviews, already on the calendar.</h2>
+      <p>Log in to see today's schedule, confirm slots, and pick up where you left off.</p>
+    </div>
+    <span class="footnote">© 2026 Docket</span>
+  </div>
+
+  <div class="auth-form-side">
+    <div class="auth-form-wrap">
+      <a href="index.html" class="back-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+        Back to home
+      </a>
+      <h1>Welcome back</h1>
+      <p class="lede">Log in to your Docket account.</p>
+
+      <div class="role-tabs">
+        <button type="button" class="role-tab is-active" data-role="company">Company</button>
+        <button type="button" class="role-tab" data-role="interviewer">Interviewer</button>
+      </div>
+
+      <form id="loginForm" novalidate data-active-role="company">
+        <div class="form-banner-error"></div>
+        <div class="form-group">
+          <label class="form-label" for="loginEmail">Email address</label>
+          <div class="field-icon-input">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="2 7 12 13 22 7"/></svg>
+            <input class="form-control" type="email" id="loginEmail" name="email" required placeholder="you@company.com">
+          </div>
+          <span class="form-error">Enter a valid email address.</span>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="loginPassword">Password</label>
+          <div class="field-icon-input">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            <input class="form-control" type="password" id="loginPassword" name="password" required placeholder="Enter your password" data-role="password">
+          </div>
+          <span class="form-error">Enter your password.</span>
+        </div>
+
+        <div class="form-group" style="display:flex;align-items:center;justify-content:space-between;">
+          <label class="checkbox-row">
+            <input type="checkbox" name="remember">
+            Remember me
+          </label>
+          <a href="#" style="font-size:0.85rem;color:var(--primary);font-weight:600;">Forgot password?</a>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block" data-role-submit-label="login">Log in as company</button>
+      </form>
+
+      <p class="auth-switch">Don't have an account? <a href="register.html">Register here</a></p>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
